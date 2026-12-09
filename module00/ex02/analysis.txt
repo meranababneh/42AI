@@ -1,0 +1,76 @@
+# EXERCISE 02 – THE PAPERWORK
+
+## ANALYSIS
+
+### Question 1: What is the required notice period? Is the tenant eligible for a reduced notice period? Explain why and cite the relevant articles.
+
+**Answer:**
+
+Under Article 6.1 of the tenancy agreement and Article L-212 of the Housing Code, the standard notice period when the tenant terminates the agreement is three (3) months.
+
+However, Article L-213 (1°) of the Housing Code reduces the notice period to one (1) month if the rented home is located in a high-demand rental area listed in the Appendix.
+
+According to Section II of the tenancy agreement, the property is located at 27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta.
+
+The Appendix to the Housing Code explicitly lists Light City (Ursa Minor Beta) as a high-demand rental area.
+
+Therefore, the tenant is eligible for the reduced one-month notice period under Article L-213 (1°).
+
+To benefit from this reduced period, the tenant must state the reason in the notice letter and provide supporting proof when sending it. Otherwise, the standard three-month notice period applies.
+
+Moving to Magrathea is not itself a reason for reduced notice under Article L-213. The applicable reason is the location of the current rented property in Light City.
+
+### Question 2: When does the notice period start? What is the earliest legal departure date, and is it compatible with the planned move to Magrathea in five weeks?
+
+**Answer:**
+
+Under Article L-214 of the Housing Code, notice must be given using one of the following methods:
+
+- Recorded delivery with acknowledgement of receipt.
+- Bailiff's notice.
+- Hand delivery against a signed receipt.
+
+The notice period starts on the day the landlord receives the notice letter, not the day it is sent.
+
+If the tenant successfully claims the reduced one-month notice period under Article L-213 (1°), the earliest legal departure date is one month after the landlord receives the notice letter.
+
+If the tenant does not provide the required reason and supporting proof, the standard three-month notice period under Article L-212 applies instead.
+
+The exact calendar departure date cannot be determined from the provided documents because they do not specify when the landlord will receive the notice letter.
+
+The planned move to Magrathea in five weeks is compatible with the one-month notice period, provided the landlord receives the notice in time and the required supporting proof is included.
+
+Under Article L-215, the tenant only owes rent and charges for the duration of the notice period, unless a new tenant occupies the property earlier with the landlord's agreement.
+
+### Question 3: Which clauses in the tenancy agreement are forbidden under the Housing Code? Identify each clause and cite the relevant legal article.
+
+**Answer:**
+
+Article L-210 of the Housing Code states that its provisions are mandatory and that a tenancy agreement cannot contain terms that are detrimental to the tenant.
+
+According to Article L-220, the following clauses in the tenancy agreement are forbidden and are considered unwritten, meaning they have no legal effect:
+
+| Tenancy Agreement Clause | Description | Housing Code Article |
+|---|---|---|
+| Article 4.1 – Method of Payment | Requires the tenant to pay rent exclusively by direct debit. | Article L-220 (a) |
+| Article 4.2 – Late Payment | Imposes a penalty of 10% of the rent for every week of delay. | Article L-220 (b) |
+| Article 7.3 – Insurance | Requires the tenant to insure the property exclusively with VOGON INSURANCE, an insurer chosen by the landlord. | Article L-220 (d) |
+| Article 7.5 – Pets | Completely prohibits keeping any pet in the property. | Article L-220 (c) |
+
+Article L-220 (c) allows pets except for species classified as dangerous.
+
+These four clauses have no legal effect. However, Article L-220 states that the remaining parts of the tenancy agreement continue to apply.
+
+**Additional observation:**
+
+Section VII of the tenancy agreement states that the tenant must not alter the property without the landlord's written consent. This is consistent with Article L-218 of the Housing Code.
+
+However, Article L-218 clarifies that the tenant may freely carry out improvements that do not amount to alterations, such as painting or putting up shelves.
+
+### Conclusion
+
+The tenant is eligible for a reduced one-month notice period because the property is located in Light City, which is listed as a high-demand rental area in the Housing Code Appendix.
+
+The notice period begins when the landlord receives the notice letter. Therefore, the planned move to Magrathea in five weeks is compatible with the reduced notice period, provided the tenant states the legal reason and supplies supporting proof when sending the notice.
+
+The four forbidden clauses are Articles 4.1, 4.2, 7.3, and 7.5 of the tenancy agreement, under Article L-220 of the Housing Code.

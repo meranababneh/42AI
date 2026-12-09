@@ -1,0 +1,60 @@
+MESSAGE 1
+
+- Tool used: Gemini
+
+- Original prompt:
+write me an email for my boss
+
+- Result:
+Gemini provided a general email template with placeholders for the boss's name, email address, subject, and message details. It did not write a specific email because no context was provided.
+
+- Improved prompt:
+I am a project manager at Lumio, a company that makes lamps and light fittings. Our company is moving its headquarters to Magrathea in five weeks. Write a professional email to my manager, Marek, asking about the exact moving date, what employees need to prepare, and which moving expenses the company will cover. Keep the email clear, polite, and professional.
+
+- Result:
+Gemini generated a professional and detailed email to Marek. It included three specific questions about the moving date, employee preparations, and expenses covered by the company.
+
+- What made the difference:
+Adding context, specific details, and clear instructions MESSAGE 2
+
+- Tool used: Gemini
+
+- Original prompt:
+dinner idea
+
+- Result:
+Gemini suggested four different dinner ideas, including shrimp pasta, roasted chicken with vegetables, a Mediterranean bowl, and lentil soup. It also asked about available ingredients and food preferences.helped Gemini generate a more relevant and professional email.
+- Improved prompt:
+I am a project manager at Lumio. I live with my partner and our two children, aged 9 and 6. We are preparing to move to another planet, so we are busy packing boxes. Suggest one easy and affordable dinner for four people. It should take no more than 30 minutes to prepare and be suitable for children. Include the ingredients and simple cooking instructions.
+
+- Result:
+Gemini suggested a one-pan cheesy beef and taco pasta recipe for four people. It takes 25 minutes to prepare, uses affordable ingredients, has mild flavors suitable for children, and includes ingredients and step-by-step instructions.
+
+- What made the difference:
+Adding information about the family, the moving situation, the budget, preparation time, and food preferences helped Gemini provide a more suitable and specific dinner idea.
+MESSAGE 3
+
+- Tool used: Gemini
+
+- Original prompt:
+explain pensions
+
+MESSAGE 3
+
+- Tool used: Gemini
+
+- Original prompt:
+explain pensions
+
+- Result:
+Gemini provided a detailed explanation of pensions, including their main types, benefits, and how people receive money after retirement. The explanation was too advanced for a 9-year-old child.
+
+- Improved prompt:
+My 9-year-old child is asking why their grandmother does not work anymore. Explain what a pension is and why people receive it after they retire. Use very simple English that a 9-year-old can understand. Include an easy example to help the child understand.
+
+- Result:
+Gemini explained pensions using simple language that a 9-year-old can understand. It used the example of a retirement piggy bank and saving coins to explain why Grandma receives money after retiring.
+
+- What made the difference:
+Adding the child's age, the reason for the question, and instructions to use simple language and an example helped Gemini provide a more suitable and understandable explanation.
+
